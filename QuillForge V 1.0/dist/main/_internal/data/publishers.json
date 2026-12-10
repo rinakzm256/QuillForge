@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pub_01",
+    "name": "Pulp Penny Papers",
+    "tier": "Easy",
+    "specialties": ["Cozy"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 15,
+    "custom_note": "Fast turnaround, low standards! Just give us something readable."
+  },
+  {
+    "id": "pub_02",
+    "name": "Hearthside Press",
+    "tier": "Easy",
+    "specialties": ["Cozy", "Historical"],
+    "pay_multiplier": 1.1,
+    "strictness": 0.85,
+    "min_words": 20,
+    "custom_note": "We love warm, comforting narratives with clear themes."
+  },
+  {
+    "id": "pub_03",
+    "name": "Chronicle Gazette",
+    "tier": "Medium",
+    "specialties": ["Historical"],
+    "pay_multiplier": 1.4,
+    "strictness": 1.0,
+    "min_words": 30,
+    "custom_note": "Factual accuracy and clear prose are required for publication."
+  },
+  {
+    "id": "pub_04",
+    "name": "Neon Pulse Media",
+    "tier": "Medium",
+    "specialties": ["Cyberpunk", "Sci-Fi"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.05,
+    "min_words": 35,
+    "custom_note": "Grit, tech, and fast pacing. Keep the readers hooked."
+  },
+  {
+    "id": "pub_05",
+    "name": "Starlight Monthly",
+    "tier": "Medium",
+    "specialties": ["Sci-Fi", "Fantasy"],
+    "pay_multiplier": 1.6,
+    "strictness": 1.1,
+    "min_words": 40,
+    "custom_note": "Looking for imaginative worldbuilding and clear prompt alignment."
+  },
+  {
+    "id": "pub_06",
+    "name": "Apex Cybernetics Quarterly",
+    "tier": "Hard",
+    "specialties": ["Cyberpunk"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 50,
+    "custom_note": "High precision required. Casual drafts will be turned away."
+  },
+  {
+    "id": "pub_07",
+    "name": "Ironclad Historical Review",
+    "tier": "Hard",
+    "specialties": ["Historical", "Fantasy"],
+    "pay_multiplier": 2.4,
+    "strictness": 1.3,
+    "min_words": 60,
+    "custom_note": "Rigorous evaluation. Only well-researched manuscripts qualify."
+  },
+  {
+    "id": "pub_08",
+    "name": "Voidwalker Science Journal",
+    "tier": "Hard",
+    "specialties": ["Sci-Fi"],
+    "pay_multiplier": 2.5,
+    "strictness": 1.35,
+    "min_words": 65,
+    "custom_note": "Strict sci-fi parameters. We demand depth and technical immersion."
+  },
+  {
+    "id": "pub_09",
+    "name": "Aetherium High Fantasy Guild",
+    "tier": "Elite",
+    "specialties": ["Fantasy", "Cozy"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 75,
+    "custom_note": "Only majestic prose worthy of the arch-mage archives will pass."
+  },
+  {
+    "id": "pub_10",
+    "name": "OmniCorp Syndicate",
+    "tier": "Elite",
+    "specialties": ["Cyberpunk", "Sci-Fi", "Historical"],
+    "pay_multiplier": 3.5,
+    "strictness": 1.5,
+    "min_words": 80,
+    "custom_note": "Maximum payout for flawless execution. Rejections are absolute."
+  }
+]

@@ -1,0 +1,1206 @@
+[
+  {
+    "id": 1,
+    "genre": "Cyberpunk",
+    "topic": "A tense negotiation in a neon-drenched alleyway with corporate agent Vance.",
+    "rules": {
+      "min_words": 40,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["neon", "vance", "alley", "chrome", "hacker", "corp", "deck", "street", "cyberware"],
+      "penalty_keywords": ["dragon", "magic", "sword", "fairy", "wizard"]
+    }
+  },
+  {
+    "id": 2,
+    "genre": "Cyberpunk",
+    "topic": "A rogue AI attempting to write romance poetry",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["ai", "poetry", "code", "sentience", "server", "heart", "algorithm", "digital"],
+      "penalty_keywords": ["castle", "knight", "shield", "carriage"]
+    }
+  },
+  {
+    "id": 3,
+    "genre": "Cyberpunk",
+    "topic": "Infiltrating a high-security mega-corporate server vault",
+    "rules": {
+      "min_words": 50,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["vault", "corporate", "firewall", "ice", "heist", "terminal", "security", "data"],
+      "penalty_keywords": ["pirate", "galleon", "sails", "potion"]
+    }
+  },
+  {
+    "id": 4,
+    "genre": "Cyberpunk",
+    "topic": "A street doc performing emergency repairs on an android",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["doc", "android", "wires", "synthetic", "oil", "scalpel", "circuit", "silicon"],
+      "penalty_keywords": ["elves", "thatch", "tome", "cauldron"]
+    }
+  },
+  {
+    "id": 5,
+    "genre": "Cyberpunk",
+    "topic": "An illegal hover-bike race through the undercity lower levels",
+    "rules": {
+      "min_words": 45,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["race", "hover", "underbelly", "nitro", "exhaust", "speed", "asphalt", "engine"],
+      "penalty_keywords": ["chariot", "monk", "monastery", "plow"]
+    }
+  },
+  {
+    "id": 6,
+    "genre": "Cyberpunk",
+    "topic": "A noir detective investigating a memory-erasure conspiracy",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["detective", "memory", "rain", "trenchcoat", "chip", "clue", "noir", "synapse"],
+      "penalty_keywords": ["goblin", "dwarf", "shield", "troll"]
+    }
+  },
+  {
+    "id": 7,
+    "genre": "Cyberpunk",
+    "topic": "Smuggling black-market cybernetics past orbital customs",
+    "rules": {
+      "min_words": 50,
+      "max_words": 950,
+      "min_relevance_score": 1,
+      "boost_keywords": ["customs", "cybernetics", "smuggle", "orbit", "bribe", "contraband", "scanner"],
+      "penalty_keywords": ["pasture", "wagon", "blacksmith", "anarchist"]
+    }
+  },
+  {
+    "id": 8,
+    "genre": "Cyberpunk",
+    "topic": "A glitching holographic pop star seeking freedom",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["hologram", "star", "glitch", "fame", "stage", "concert", "light", "projection"],
+      "penalty_keywords": ["quill", "parchment", "samurai", "katana"]
+    }
+  },
+  {
+    "id": 9,
+    "genre": "Cyberpunk",
+    "topic": "Hacking the city weather-control grid to trigger a blackout",
+    "rules": {
+      "min_words": 40,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["grid", "blackout", "weather", "storm", "terminal", "lightning", "hack", "power"],
+      "penalty_keywords": ["spear", "legion", "centurion", "toga"]
+    }
+  },
+  {
+    "id": 10,
+    "genre": "Cyberpunk",
+    "topic": "A mercenary defending a noodle shop from syndicate enforcers",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["merc", "syndicate", "noodles", "gunfire", "chef", "blaster", "bullets", "shop"],
+      "penalty_keywords": ["scroll", "barbarian", "blunderbuss", "paladin"]
+    }
+  },
+  {
+    "id": 11,
+    "genre": "Cyberpunk",
+    "topic": "A bounty hunter tracking a target into a virtual reality club",
+    "rules": {
+      "min_words": 45,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["bounty", "vr", "avatar", "club", "visor", "tracker", "simulation", "cyber"],
+      "penalty_keywords": ["peasant", "harness", "plow", "tallow"]
+    }
+  },
+  {
+    "id": 12,
+    "genre": "Cyberpunk",
+    "topic": "A courier delivering an encrypted neural drive across town",
+    "rules": {
+      "min_words": 30,
+      "max_words": 700,
+      "min_relevance_score": 1,
+      "boost_keywords": ["courier", "neural", "drive", "chase", "deadline", "transit", "data", "package"],
+      "penalty_keywords": ["gargoyle", "cathedral", "monk", "scribe"]
+    }
+  },
+  {
+    "id": 13,
+    "genre": "Cyberpunk",
+    "topic": "An armorer customizing a mechanical exo-suit for a pit fighter",
+    "rules": {
+      "min_words": 40,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["exo-suit", "pit", "hydraulics", "arena", "welder", "steel", "plating", "servo"],
+      "penalty_keywords": ["alchemy", "potion", "fairy", "unicorn"]
+    }
+  },
+  {
+    "id": 14,
+    "genre": "Cyberpunk",
+    "topic": "A black-hat hacker discovering a world-ending kill switch",
+    "rules": {
+      "min_words": 50,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["hacker", "payload", "system", "apocalypse", "root", "virus", "code", "network"],
+      "penalty_keywords": ["musket", "gallows", "tavern", "ale"]
+    }
+  },
+  {
+    "id": 15,
+    "genre": "Cyberpunk",
+    "topic": "A corporate executive staging their own fake assassination",
+    "rules": {
+      "min_words": 40,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["executive", "assassination", "fake", "stunt", "media", "shares", "boardroom", "suite"],
+      "penalty_keywords": ["dungeon", "ogre", "troll", "mace"]
+    }
+  },
+  {
+    "id": 16,
+    "genre": "Cyberpunk",
+    "topic": "A cybernetically enhanced dog rescuing its owner from captivity",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["dog", "rescue", "cyberdog", "facility", "scout", "guard", "sensor", "bark"],
+      "penalty_keywords": ["crown", "throne", "scepter", "duke"]
+    }
+  },
+  {
+    "id": 17,
+    "genre": "Cyberpunk",
+    "topic": "Scavenging an abandoned orbital satellite for vintage tech",
+    "rules": {
+      "min_words": 45,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["satellite", "tech", "scavenger", "zero-g", "debris", "airlock", "suit", "salvage"],
+      "penalty_keywords": ["haystack", "barn", "cow", "butter"]
+    }
+  },
+  {
+    "id": 18,
+    "genre": "Cyberpunk",
+    "topic": "A rebel broadcast signal overtaking every screen in the metropolis",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["broadcast", "rebel", "signal", "screens", "pirate", "freedom", "transmission", "frequency"],
+      "penalty_keywords": ["chivalry", "joust", "lance", "herald"]
+    }
+  },
+  {
+    "id": 19,
+    "genre": "Cyberpunk",
+    "topic": "An underworld auction for illegal military-grade bio-chips",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["auction", "bio-chips", "bid", "shadows", "wealth", "contraband", "bidding", "implants"],
+      "penalty_keywords": ["scythe", "reaper", "harvest", "flail"]
+    }
+  },
+  {
+    "id": 20,
+    "genre": "Cyberpunk",
+    "topic": "A synthetic human coping with expired maintenance protocols",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["synth", "maintenance", "lifespan", "battery", "decay", "core", "degeneration", "model"],
+      "penalty_keywords": ["gargoyle", "abbey", "vicar", "pulpit"]
+    }
+  },
+
+  {
+    "id": 21,
+    "genre": "Cozy",
+    "topic": "A cozy mystery involving a stolen blueberry pie from Mrs. Gable's bakery.",
+    "rules": {
+      "min_words": 25,
+      "max_words": 700,
+      "min_relevance_score": 1,
+      "boost_keywords": ["pie", "gable", "blueberry", "crumbs", "bakery", "crust", "flour", "recipe"],
+      "penalty_keywords": ["cyberware", "laser", "cyberspace", "plasma"]
+    }
+  },
+  {
+    "id": 22,
+    "genre": "Cozy",
+    "topic": "A tea shop owner helping a ghost find peace through earl grey",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["tea", "ghost", "kettle", "steep", "spirit", "mug", "earl", "pot"],
+      "penalty_keywords": ["subspace", "starship", "thruster", "warp"]
+    }
+  },
+  {
+    "id": 23,
+    "genre": "Cozy",
+    "topic": "Organizing a small-town autumn festival and baking contest",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["festival", "baking", "pumpkin", "autumn", "ribbon", "cider", "booth", "town"],
+      "penalty_keywords": ["bio-chip", "implants", "exosuit", "orbit"]
+    }
+  },
+  {
+    "id": 24,
+    "genre": "Cozy",
+    "topic": "A bookshop cat solving the mystery of misplaced classic novels",
+    "rules": {
+      "min_words": 25,
+      "max_words": 700,
+      "min_relevance_score": 1,
+      "boost_keywords": ["cat", "mystery", "bookstore", "shelf", "pages", "whiskers", "novel", "purr"],
+      "penalty_keywords": ["blaster", "hyperdrive", "cyberdog", "terminal"]
+    }
+  },
+  {
+    "id": 25,
+    "genre": "Cozy",
+    "topic": "Restoring an abandoned seaside cottage on a rainy afternoon",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["cottage", "rain", "paint", "ocean", "cozy", "blanket", "porch", "waves"],
+      "penalty_keywords": ["firewall", "hacker", "neural", "blackout"]
+    }
+  },
+  {
+    "id": 26,
+    "genre": "Cozy",
+    "topic": "A knitter unraveling a secret message woven into a vintage sweater",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["knitting", "sweater", "yarn", "stitch", "needle", "wool", "pattern", "secret"],
+      "penalty_keywords": ["blaster", "syndicate", "subspace", "cyberspace"]
+    }
+  },
+  {
+    "id": 27,
+    "genre": "Cozy",
+    "topic": "A bed and breakfast host catering to a surprisingly eccentric guest",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["breakfast", "guest", "pancakes", "inn", "room", "morning", "host", "tea"],
+      "penalty_keywords": ["cybernetics", "matrix", "hologram", "nano"]
+    }
+  },
+  {
+    "id": 28,
+    "genre": "Cozy",
+    "topic": "Discovering a hidden garden behind an ancient stone wall",
+    "rules": {
+      "min_words": 25,
+      "max_words": 700,
+      "min_relevance_score": 1,
+      "boost_keywords": ["garden", "wall", "flowers", "ivy", "gate", "bloom", "trowel", "petals"],
+      "penalty_keywords": ["android", "stasis", "quarantine", "orbit"]
+    }
+  },
+  {
+    "id": 29,
+    "genre": "Cozy",
+    "topic": "A village potter crafting a custom mug for an old friend",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["potter", "mug", "clay", "wheel", "glaze", "kiln", "hands", "craft"],
+      "penalty_keywords": ["dyson", "wormhole", "glitch", "mainframe"]
+    }
+  },
+  {
+    "id": 30,
+    "genre": "Cozy",
+    "topic": "Searching for a missing heirloom ring at a community yard sale",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["ring", "sale", "yard", "attic", "antique", "jewel", "box", "heirloom"],
+      "penalty_keywords": ["supernova", "exoplanet", "subspace", "laser"]
+    }
+  },
+  {
+    "id": 31,
+    "genre": "Cozy",
+    "topic": "A local librarian organizing a midnight stargazing event",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["librarian", "stars", "library", "telescope", "night", "books", "constellation", "blanket"],
+      "penalty_keywords": ["cyberware", "syndicate", "merc", "ice"]
+    }
+  },
+  {
+    "id": 32,
+    "genre": "Cozy",
+    "topic": "Reconciling two rival flower shop owners before the spring parade",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["flowers", "parade", "roses", "rival", "bouquet", "petals", "shop", "spring"],
+      "penalty_keywords": ["orbital", "starship", "subspace", "blaster"]
+    }
+  },
+  {
+    "id": 33,
+    "genre": "Cozy",
+    "topic": "A snowbound winter evening in a rustic cabin with hot cocoa",
+    "rules": {
+      "min_words": 25,
+      "max_words": 700,
+      "min_relevance_score": 1,
+      "boost_keywords": ["cabin", "cocoa", "snow", "fireplace", "winter", "warmth", "blanket", "flames"],
+      "penalty_keywords": ["hacker", "mainframe", "cyberspace", "implants"]
+    }
+  },
+  {
+    "id": 34,
+    "genre": "Cozy",
+    "topic": "A clockmaker fixing a heirloom grandfather clock that chimes early",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["clock", "chime", "gears", "pendulum", "tick", "brass", "clockmaker", "spring"],
+      "penalty_keywords": ["terraformer", "biome", "biodome", "galaxy"]
+    }
+  },
+  {
+    "id": 35,
+    "genre": "Cozy",
+    "topic": "A community garden harvest meal where everyone brings a dish",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["harvest", "meal", "carrots", "soup", "neighbors", "feast", "table", "bread"],
+      "penalty_keywords": ["exosuit", "plasma", "cybernetics", "dock"]
+    }
+  },
+  {
+    "id": 36,
+    "genre": "Cozy",
+    "topic": "Finding old love letters hidden beneath the floorboards of an attic",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["letters", "attic", "ink", "envelope", "ribbon", "secret", "paper", "love"],
+      "penalty_keywords": ["wormhole", "radar", "holodeck", "drone"]
+    }
+  },
+  {
+    "id": 37,
+    "genre": "Cozy",
+    "topic": "A lighthouse keeper baking bread while listening to sea shanties",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["lighthouse", "bread", "dough", "sea", "waves", "beacon", "song", "oven"],
+      "penalty_keywords": ["cyberdog", "supernova", "grid", "bio-chip"]
+    }
+  },
+  {
+    "id": 38,
+    "genre": "Cozy",
+    "topic": "Teaching a group of eager children how to plant their first saplings",
+    "rules": {
+      "min_words": 25,
+      "max_words": 700,
+      "min_relevance_score": 1,
+      "boost_keywords": ["plant", "children", "tree", "sapling", "dirt", "shovel", "water", "kids"],
+      "penalty_keywords": ["freighter", "blackout", "firewall", "terminal"]
+    }
+  },
+  {
+    "id": 39,
+    "genre": "Cozy",
+    "topic": "A quiet afternoon spent listening to vinyl records in a dusty attic",
+    "rules": {
+      "min_words": 25,
+      "max_words": 700,
+      "min_relevance_score": 1,
+      "boost_keywords": ["vinyl", "records", "music", "needle", "attic", "dust", "song", "album"],
+      "penalty_keywords": ["subspace", "cyberspace", "hyperdrive", "alien"]
+    }
+  },
+  {
+    "id": 40,
+    "genre": "Cozy",
+    "topic": "A pet groomer preparing a pampered poodle for a village dog show",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["poodle", "show", "grooming", "shampoo", "ribbon", "brush", "dog", "paws"],
+      "penalty_keywords": ["stasis", "exoplanet", "laser", "orbit"]
+    }
+  },
+
+  {
+    "id": 41,
+    "genre": "Historical",
+    "topic": "A historical account of a lost Roman legion in northern Britain",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["roman", "legion", "shield", "scotland", "centurion", "march", "scotland", "fog"],
+      "penalty_keywords": ["cyberware", "subspace", "robot", "hologram"]
+    }
+  },
+  {
+    "id": 42,
+    "genre": "Historical",
+    "topic": "A Victorian detective inspecting a locked clocktower murder",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["victorian", "detective", "fog", "london", "clocktower", "evidence", "magnifying", "cobblestones"],
+      "penalty_keywords": ["laser", "android", "starship", "firewall"]
+    }
+  },
+  {
+    "id": 43,
+    "genre": "Historical",
+    "topic": "A Renaissance painter attempting to finish a fresco before deadline",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["painter", "fresco", "plaster", "canvas", "patron", "brush", "pigment", "scaffold"],
+      "penalty_keywords": ["cyberspace", "warp", "orbit", "bio-chip"]
+    }
+  },
+  {
+    "id": 44,
+    "genre": "Historical",
+    "topic": "A Silk Road merchant trading spices in ancient Samarkand",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["merchant", "spices", "silk", "caravan", "camel", "market", "coins", "silkroad"],
+      "penalty_keywords": ["hacker", "terminal", "subspace", "holodeck"]
+    }
+  },
+  {
+    "id": 45,
+    "genre": "Historical",
+    "topic": "A medieval scribe copying an illuminated manuscript by candlelight",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["scribe", "manuscript", "parchment", "quill", "ink", "monastery", "candle", "gold"],
+      "penalty_keywords": ["hyperdrive", "exosuit", "grid", "plasma"]
+    }
+  },
+  {
+    "id": 46,
+    "genre": "Historical",
+    "topic": "An 18th-century pirate captain planning a raid on a treasure ship",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["pirate", "ship", "cannon", "caribbean", "gold", "sail", "cutlass", "map"],
+      "penalty_keywords": ["cyberdog", "terraformer", "firewall", "mainframe"]
+    }
+  },
+  {
+    "id": 47,
+    "genre": "Historical",
+    "topic": "A WWII radio operator intercepting crucial encrypted enemy codes",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["radio", "codes", "morse", "antenna", "headset", "cipher", "bunker", "frequency"],
+      "penalty_keywords": ["dragon", "elf", "spellbook", "potion"]
+    }
+  },
+  {
+    "id": 48,
+    "genre": "Historical",
+    "topic": "An ancient Egyptian architect designing the inner tomb chamber",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["tomb", "architect", "pyramid", "pharaoh", "hieroglyph", "chisel", "sand", "stone"],
+      "penalty_keywords": ["laser", "cyberspace", "starship", "neural"]
+    }
+  },
+  {
+    "id": 49,
+    "genre": "Historical",
+    "topic": "A 1920s speakeasy jazz pianist witnessing a mob boss standoff",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["speakeasy", "jazz", "piano", "whiskey", "mafia", "prohibition", "music", "gin"],
+      "penalty_keywords": ["orc", "wand", "subspace", "exoplanet"]
+    }
+  },
+  {
+    "id": 50,
+    "genre": "Historical",
+    "topic": "A samurai defending a small rural village from bandits during harvest",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["samurai", "bandits", "katana", "village", "rice", "honor", "blade", "shogun"],
+      "penalty_keywords": ["cyberware", "hacker", "radar", "holodeck"]
+    }
+  },
+  {
+    "id": 51,
+    "genre": "Historical",
+    "topic": "A stagecoach driver navigating a dangerous mountain pass in 1870",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["stagecoach", "pass", "horses", "whip", "mountain", "trail", "revolver", "dust"],
+      "penalty_keywords": ["warp", "android", "implants", "exosuit"]
+    }
+  },
+  {
+    "id": 52,
+    "genre": "Historical",
+    "topic": "A French Resistance fighter smuggling messages through Paris metro",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["resistance", "metro", "paris", "tunnel", "disguise", "paper", "occupation", "secret"],
+      "penalty_keywords": ["elf", "goblin", "blaster", "cyberspace"]
+    }
+  },
+  {
+    "id": 53,
+    "genre": "Historical",
+    "topic": "An astronomer in 1600s Prague observing the moons of Jupiter",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["astronomer", "jupiter", "telescope", "prague", "lens", "orbit", "stars", "glass"],
+      "penalty_keywords": ["laser", "cybernetically", "firewall", "mainframe"]
+    }
+  },
+  {
+    "id": 54,
+    "genre": "Historical",
+    "topic": "A Viking longship navigator steering through a blinding North Sea gale",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["longship", "viking", "oar", "waves", "storm", "sail", "fjord", "oarsmen"],
+      "penalty_keywords": ["subspace", "cyberspace", "hacker", "bio-chip"]
+    }
+  },
+  {
+    "id": 55,
+    "genre": "Historical",
+    "topic": "A coal miner in Industrial Revolution England striking for safety",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["miner", "strike", "coal", "pickaxe", "canary", "factory", "smoke", "shaft"],
+      "penalty_keywords": ["fairy", "wand", "starship", "exoplanet"]
+    }
+  },
+  {
+    "id": 56,
+    "genre": "Historical",
+    "topic": "A court jester using subtle satire to warn the King of a rebellion",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["jester", "king", "crown", "throne", "satire", "rebellion", "bells", "court"],
+      "penalty_keywords": ["terminal", "cyberware", "laser", "holodeck"]
+    }
+  },
+  {
+    "id": 57,
+    "genre": "Historical",
+    "topic": "A pioneer family crossing the Great Plains in a covered wagon",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["wagon", "plains", "oxen", "prairie", "trail", "river", "wheel", "settler"],
+      "penalty_keywords": ["hyperdrive", "hacker", "cyberspace", "dyson"]
+    }
+  },
+  {
+    "id": 58,
+    "genre": "Historical",
+    "topic": "An Elizabethan actor performing at the Globe Theatre before Royalty",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["actor", "theatre", "globe", "crown", "script", "costume", "stage", "play"],
+      "penalty_keywords": ["blaster", "subspace", "exosuit", "radar"]
+    }
+  },
+  {
+    "id": 59,
+    "genre": "Historical",
+    "topic": "A Mayan astronomer tracking the solstice atop a stone pyramid",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["mayan", "solstice", "sun", "pyramid", "calendar", "shadow", "stone", "temple"],
+      "penalty_keywords": ["cyberdog", "terminal", "hacker", "firewall"]
+    }
+  },
+  {
+    "id": 60,
+    "genre": "Historical",
+    "topic": "A Gold Rush prospector panning for nuggets in an icy mountain creek",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["gold", "prospector", "pan", "nugget", "river", "creek", "pickaxe", "claim"],
+      "penalty_keywords": ["warp", "android", "holodeck", "subspace"]
+    }
+  },
+
+  {
+    "id": 61,
+    "genre": "Fantasy",
+    "topic": "A fantasy tavern brawl from the disgruntled bartender's perspective",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["tavern", "bartender", "ale", "brawl", "dwarf", "elf", "mug", "barstool"],
+      "penalty_keywords": ["hacker", "mainframe", "subspace", "terminal"]
+    }
+  },
+  {
+    "id": 62,
+    "genre": "Fantasy",
+    "topic": "An apprentice dragon-rider taking their first solo flight over peaks",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["dragon", "flight", "scales", "wings", "saddle", "fire", "clouds", "rider"],
+      "penalty_keywords": ["cyberware", "laser", "radar", "freighter"]
+    }
+  },
+  {
+    "id": 63,
+    "genre": "Fantasy",
+    "topic": "A necromancer struggling with an overly cheerful skeleton minion",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["necromancer", "skeleton", "bones", "spell", "magic", "undead", "tomb", "minion"],
+      "penalty_keywords": ["starship", "subspace", "dock", "hyperdrive"]
+    }
+  },
+  {
+    "id": 64,
+    "genre": "Fantasy",
+    "topic": "Infiltrating a sunken sea-elf kingdom to retrieve an enchanted pearl",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["sea-elf", "pearl", "ocean", "magic", "trident", "ruins", "gills", "enchanted"],
+      "penalty_keywords": ["exosuit", "grid", "blackout", "terminal"]
+    }
+  },
+  {
+    "id": 65,
+    "genre": "Fantasy",
+    "topic": "A potion brewer accidentally creating a batch of floating soup",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["potion", "soup", "cauldron", "herbs", "brew", "magic", "float", "vial"],
+      "penalty_keywords": ["android", "cyberspace", "firewall", "warp"]
+    }
+  },
+  {
+    "id": 66,
+    "genre": "Fantasy",
+    "topic": "A knight attempting to reason with a talking enchanted sword",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["knight", "sword", "steel", "blade", "enchantment", "talk", "sheath", "armor"],
+      "penalty_keywords": ["blaster", "subspace", "holodeck", "bio-chip"]
+    }
+  },
+  {
+    "id": 67,
+    "genre": "Fantasy",
+    "topic": "Escorting a snobbish goblin prince across a monster-infested swamp",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["goblin", "swamp", "mud", "crown", "escort", "bog", "prince", "monster"],
+      "penalty_keywords": ["laser", "orbit", "freighter", "radar"]
+    }
+  },
+  {
+    "id": 68,
+    "genre": "Fantasy",
+    "topic": "A wizard taking their final exam at the High Academy of Arcane Arts",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["wizard", "exam", "staff", "robe", "spellbook", "mana", "tower", "academy"],
+      "penalty_keywords": ["cybernetics", "matrix", "hacker", "stasis"]
+    }
+  },
+  {
+    "id": 69,
+    "genre": "Fantasy",
+    "topic": "A forest ranger defending an ancient mother-tree from corruption",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["ranger", "tree", "forest", "bow", "arrow", "corruption", "leaves", "nature"],
+      "penalty_keywords": ["terminal", "exosuit", "subspace", "warp"]
+    }
+  },
+  {
+    "id": 70,
+    "genre": "Fantasy",
+    "topic": "A rogue stealthily pickpocketing a magical ring from a sleeping giant",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["rogue", "giant", "ring", "stealth", "boots", "snore", "pocket", "dagger"],
+      "penalty_keywords": ["hacker", "cyberdog", "holodeck", "firewall"]
+    }
+  },
+  {
+    "id": 71,
+    "genre": "Fantasy",
+    "topic": "A centaur cartographer mapping uncharted mystical floating islands",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["centaur", "islands", "hooves", "map", "floating", "compass", "sky", "parchment"],
+      "penalty_keywords": ["hyperdrive", "blaster", "subspace", "radar"]
+    }
+  },
+  {
+    "id": 72,
+    "genre": "Fantasy",
+    "topic": "A witch opening a bakery where pastries grant temporary magical talents",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["witch", "bakery", "pastry", "flour", "charm", "magic", "oven", "bread"],
+      "penalty_keywords": ["android", "grid", "bio-chip", "starship"]
+    }
+  },
+  {
+    "id": 73,
+    "genre": "Fantasy",
+    "topic": "A paladin seeking forgiveness at a remote mountain shrine",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["paladin", "shrine", "shield", "light", "pardon", "armor", "prayer", "holy"],
+      "penalty_keywords": ["cyberspace", "warp", "exosuit", "hacker"]
+    }
+  },
+  {
+    "id": 74,
+    "genre": "Fantasy",
+    "topic": "A bard attempting to win a musical duel against a mischievous fae",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["bard", "fae", "lute", "song", "music", "dance", "duel", "strings"],
+      "penalty_keywords": ["laser", "subspace", "terminal", "radar"]
+    }
+  },
+  {
+    "id": 75,
+    "genre": "Fantasy",
+    "topic": "A blacksmith forging a blade out of fallen starlight steel",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["blacksmith", "starlight", "anvil", "hammer", "forge", "blade", "steel", "sparks"],
+      "penalty_keywords": ["cyberware", "hologram", "implants", "dyson"]
+    }
+  },
+  {
+    "id": 76,
+    "genre": "Fantasy",
+    "topic": "A young phoenix learning to control its fiery rebirth cycle",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["phoenix", "rebirth", "fire", "ash", "feathers", "flame", "wings", "nest"],
+      "penalty_keywords": ["android", "subspace", "freighter", "dock"]
+    }
+  },
+  {
+    "id": 77,
+    "genre": "Fantasy",
+    "topic": "A thief breaking into the Vault of Dreams to steal a nightmare",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["thief", "nightmare", "vault", "dream", "shadow", "lock", "key", "sleep"],
+      "penalty_keywords": ["blaster", "cyberdog", "radar", "holodeck"]
+    }
+  },
+  {
+    "id": 78,
+    "genre": "Fantasy",
+    "topic": "A minotaur trying to navigate an ever-shifting enchanted labyrinth",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["minotaur", "labyrinth", "horns", "maze", "walls", "stone", "path", "corridor"],
+      "penalty_keywords": ["hacker", "warp", "grid", "bio-chip"]
+    }
+  },
+  {
+    "id": 79,
+    "genre": "Fantasy",
+    "topic": "An alchemist attempting to transmute lead into solid moonlight",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["alchemist", "moonlight", "vial", "lead", "transmutation", "flask", "elixir", "gold"],
+      "penalty_keywords": ["hyperdrive", "exosuit", "subspace", "terminal"]
+    }
+  },
+  {
+    "id": 80,
+    "genre": "Fantasy",
+    "topic": "A gargoyle coming to life at night to protect the cathedral city",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["gargoyle", "cathedral", "stone", "wings", "rooftop", "night", "city", "statue"],
+      "penalty_keywords": ["cybernetically", "starship", "firewall", "radar"]
+    }
+  },
+
+  {
+    "id": 81,
+    "genre": "Sci-Fi",
+    "topic": "A terraforming engineer witnessing the first rainfall on Mars",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["mars", "rainfall", "terraformer", "atmosphere", "dome", "water", "red", "planet"],
+      "penalty_keywords": ["dragon", "magic", "swords", "knights"]
+    }
+  },
+  {
+    "id": 82,
+    "genre": "Sci-Fi",
+    "topic": "A deep-space salvage crew investigating a ghost freighter near Jupiter",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["salvage", "jupiter", "freighter", "ship", "space", "suit", "hull", "ghost"],
+      "penalty_keywords": ["potion", "wizard", "elves", "castle"]
+    }
+  },
+  {
+    "id": 83,
+    "genre": "Sci-Fi",
+    "topic": "An astronomer detecting an artificial signal from the Andromeda galaxy",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["signal", "andromeda", "radio", "telescope", "alien", "frequency", "galaxy", "stars"],
+      "penalty_keywords": ["spear", "legion", "samurai", "katana"]
+    }
+  },
+  {
+    "id": 84,
+    "genre": "Sci-Fi",
+    "topic": "A pilot making an emergency crash landing on an ocean exoplanet",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["pilot", "exoplanet", "cockpit", "crash", "ocean", "waves", "ship", "life-raft"],
+      "penalty_keywords": ["tomb", "pharaoh", "parchment", "quill"]
+    }
+  },
+  {
+    "id": 85,
+    "genre": "Sci-Fi",
+    "topic": "A research station AI deciding whether to quarantine its human crew",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["ai", "quarantine", "station", "crew", "virus", "lockdown", "protocol", "door"],
+      "penalty_keywords": ["goblin", "dwarf", "shield", "carriage"]
+    }
+  },
+  {
+    "id": 86,
+    "genre": "Sci-Fi",
+    "topic": "A temporal inspector stopping a time tourist from altering history",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["temporal", "time", "paradox", "history", "inspector", "timeline", "tourist", "future"],
+      "penalty_keywords": ["cauldron", "wand", "spellbook", "witch"]
+    }
+  },
+  {
+    "id": 87,
+    "genre": "Sci-Fi",
+    "topic": "A botanical scientist growing Earth crops in a lunar biodome",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["biodome", "lunar", "crops", "soil", "moon", "oxygen", "plants", "greenhouse"],
+      "penalty_keywords": ["joust", "knight", "mace", "chivalry"]
+    }
+  },
+  {
+    "id": 88,
+    "genre": "Sci-Fi",
+    "topic": "A generational starship captain making first contact with alien probes",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["starship", "probe", "captain", "alien", "bridge", "contact", "lightyears", "hull"],
+      "penalty_keywords": ["monastery", "scribe", "abbey", "vicar"]
+    }
+  },
+  {
+    "id": 89,
+    "genre": "Sci-Fi",
+    "topic": "A drone operator racing through asteroid belts to deliver emergency fuel",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["drone", "asteroid", "fuel", "thrusters", "dock", "cargo", "space", "belt"],
+      "penalty_keywords": ["troll", "fairy", "unicorn", "sword"]
+    }
+  },
+  {
+    "id": 90,
+    "genre": "Sci-Fi",
+    "topic": "A human ambassador attending an intergalactic Senate hearing",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["ambassador", "senate", "speech", "alien", "galaxy", "diplomat", "vote", "hearing"],
+      "penalty_keywords": ["barbarian", "blunderbuss", "paladin", "alchemist"]
+    }
+  },
+  {
+    "id": 91,
+    "genre": "Sci-Fi",
+    "topic": "A Dyson Sphere technician repairing power relays in solar proximity",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["dyson", "relays", "sun", "solar", "heat", "energy", "suit", "radiation"],
+      "penalty_keywords": ["peasant", "plow", "blacksmith", "anarchist"]
+    }
+  },
+  {
+    "id": 92,
+    "genre": "Sci-Fi",
+    "topic": "A cloned worker discovering evidence of their previous iterations",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["clone", "iterations", "vat", "memory", "lab", "dna", "chamber", "genetics"],
+      "penalty_keywords": ["gallows", "tavern", "ale", "musket"]
+    }
+  },
+  {
+    "id": 93,
+    "genre": "Sci-Fi",
+    "topic": "A wormhole navigator guiding a fleet through uncharted subspace",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["wormhole", "subspace", "fleet", "hyperdrive", "jump", "stars", "navigation", "fold"],
+      "penalty_keywords": ["dungeon", "ogre", "troll", "mace"]
+    }
+  },
+  {
+    "id": 94,
+    "genre": "Sci-Fi",
+    "topic": "A planetary surveyor recording the behavior of bioluminescent wildlife",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["surveyor", "bioluminescent", "planet", "fauna", "glow", "scanner", "species", "alien"],
+      "penalty_keywords": ["crown", "throne", "scepter", "duke"]
+    }
+  },
+  {
+    "id": 95,
+    "genre": "Sci-Fi",
+    "topic": "A space station barista serving alien diplomats their regional brews",
+    "rules": {
+      "min_words": 30,
+      "max_words": 750,
+      "min_relevance_score": 1,
+      "boost_keywords": ["barista", "diplomats", "station", "coffee", "alien", "brew", "counter", "steam"],
+      "penalty_keywords": ["haystack", "barn", "cow", "butter"]
+    }
+  },
+  {
+    "id": 96,
+    "genre": "Sci-Fi",
+    "topic": "An orbital prison warden containing a breakout during a meteor shower",
+    "rules": {
+      "min_words": 45,
+      "max_words": 900,
+      "min_relevance_score": 1,
+      "boost_keywords": ["prison", "meteor", "warden", "inmate", "orbit", "cell", "breakout", "alarm"],
+      "penalty_keywords": ["chivalry", "joust", "lance", "herald"]
+    }
+  },
+  {
+    "id": 97,
+    "genre": "Sci-Fi",
+    "topic": "A cyber-biologist translating the song of deep-space void whales",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["whales", "translating", "space", "frequency", "song", "audio", "sonar", "void"],
+      "penalty_keywords": ["scythe", "reaper", "harvest", "flail"]
+    }
+  },
+  {
+    "id": 98,
+    "genre": "Sci-Fi",
+    "topic": "A stasis chamber technician waking up 100 years past their assignment",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["stasis", "technician", "cryo", "sleep", "years", "pod", "frost", "alarm"],
+      "penalty_keywords": ["gargoyle", "abbey", "vicar", "pulpit"]
+    }
+  },
+  {
+    "id": 99,
+    "genre": "Sci-Fi",
+    "topic": "A speed-of-light probe relaying its final images before black hole entry",
+    "rules": {
+      "min_words": 40,
+      "max_words": 850,
+      "min_relevance_score": 1,
+      "boost_keywords": ["probe", "blackhole", "gravity", "singularity", "camera", "horizon", "data", "event"],
+      "penalty_keywords": ["pie", "blueberry", "cottage", "yarn"]
+    }
+  },
+  {
+    "id": 100,
+    "genre": "Sci-Fi",
+    "topic": "A sentient starship contemplating retirement in a graveyard orbit",
+    "rules": {
+      "min_words": 35,
+      "max_words": 800,
+      "min_relevance_score": 1,
+      "boost_keywords": ["sentient", "starship", "orbit", "graveyard", "thrusters", "decommission", "memory", "peace"],
+      "penalty_keywords": ["potion", "cauldron", "wand", "wizard"]
+    }
+  }
+]
