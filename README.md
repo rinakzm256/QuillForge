@@ -1,7 +1,6 @@
 # QuillForge Final
 The Final Deliverable Repo for QuillForge
 
-================================================================================
 QUILLFORGE - QUICKSTART & USER GUIDE
 ================================================================================
 
