@@ -1,0 +1,57 @@
+{
+  "special_jobs": [
+    {
+      "id": "job_town_charter",
+      "npc_id": "model_npc",
+      "npc_name": "Barnaby",
+      "title": "The Town Renewal Charter",
+      "publisher": "Barnaby",
+      "genre": "News",
+      "prompt": "Draft an inspiring public proclamation outlining the town's restoration plans and rallying residents to support local revitalization.",
+      "target_words": 250,
+      "base_pay": 650,
+      "exp_reward": 120,
+      "boost_keywords": [
+        "town",
+        "community",
+        "restore",
+        "future",
+        "together"
+      ],
+      "min_level": 1,
+      "prereqs": [],
+      "repeatable": false,
+      "completion_dialogue_node": "",
+      "completion_flag": "special_job_town_charter_done"
+    },
+    {
+      "id": "job_library_writer",
+      "npc_id": "librarian",
+      "npc_name": "Ethel",
+      "title": "Repopulate the Library!",
+      "publisher": "Ethel",
+      "genre": "Fantasy",
+      "prompt": "The fantasy section is sparse thanks to a... *cough cough*... special someone. Write a short story to help inspire the young ones!",
+      "target_words": 400,
+      "base_pay": 1100,
+      "exp_reward": 220,
+      "boost_keywords": [
+        "magic",
+        "adventure",
+        "dragon",
+        "wizard",
+        "hero",
+        "quest",
+        "castle",
+        "sword",
+        "kingdom",
+        "mystery"
+      ],
+      "min_level": 1,
+      "prereqs": [],
+      "repeatable": false,
+      "completion_dialogue_node": "",
+      "completion_flag": "special_job_library_writer_done"
+    }
+  ]
+}

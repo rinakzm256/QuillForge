@@ -1,0 +1,5 @@
+{
+  "room_id": "player_bedroom",
+  "map_path": "assets/tilesets/bedroom_player.tmx",
+  "spawn_point": [160, 190]
+}

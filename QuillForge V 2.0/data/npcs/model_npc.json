@@ -1,0 +1,132 @@
+{
+  "npc_id": "model_npc",
+  "name": "Barnaby",
+  "title": "Community Steward",
+  "speed": 60.0,
+  "sprite_path": "assets/sprites/npcs/barnaby.png",
+  "splash_art_path": "assets/ui/splash/barnaby.png",
+  "interactable": true,
+  "interaction_radius": 28.0,
+  "placements": [
+    {
+      "map": "bedroom_player",
+      "x": 260,
+      "y": 90,
+      "direction": "front",
+      "behavior": {
+        "type": "idle",
+        "face_player_on_interact": true
+      }
+    }
+  ],
+  "dialogue_root": "greeting",
+  "dialogue_nodes": {
+    "greeting": {
+      "text": "Nice to meet you! I'm Barnaby, the Community Steward. How can I help you today?",
+      "choices": [
+        {
+          "label": "What can I do to help the town?",
+          "next_node": "explain_projects"
+        },
+        {
+          "label": "How are you today?",
+          "next_node": "small_talk"
+        },
+        {
+            "label": "Who...what are you?",
+            "next_node": "who_are_you"
+        }
+      ]
+    },
+    "explain_projects": {
+      "text": "Thank you for asking. To be honest... the town has fallen on some hard times. The young ones just aren't reading like they used to! If you want to help, we have various community projects that need funding!",
+      "choices": [
+        {
+          "label": "Tell me more!",
+          "next_node": "project_details"
+        },
+        {
+          "label": "Thanks! I'll see what I can do.",
+          "next_node": "greeting"
+        }
+      ]
+    },
+    "project_details": {
+      "text": "We have a long-standing history of helping our neighbors! That said, it's been a tough time lately. Get to know the townsfolk, and see if they have anything to help out with!",
+      "choices": [
+        {
+          "label": "Do you have any jobs for me?",
+          "next_node": "jobs"
+        },
+        {
+          "label": "Thanks! I'll see what I can do.",
+          "next_node": "greeting"
+        }
+      ]
+    },
+    "jobs": {
+      "text": "I just might! But first, I need to know if you have the time and energy to help out. Are you up for it?",
+      "choices": [
+        {
+          "label": "Absolutely!",
+          "next_node": "greeting"
+        }
+      ]
+    },
+    "small_talk": {
+      "text": "I'm doing great today! The mayor gave me a new humidifier, so my skin is nice and slimey.",
+      "choices": [
+        {
+          "label": "...Slimey?",
+          "next_node": "slimey_explanation"
+        },
+        {
+          "label": "Glad to hear it!",
+          "next_node": "greeting"
+        }
+      ]
+    },
+    "slimey_explanation": {
+      "text": "Slime! You know? The gooey stuff that keeps your skin moist and breathable? ...No?",
+      "choices": [
+        {
+          "label": "...Yeah, fascinating...",
+          "next_node": "greeting"
+        }
+      ]
+    },
+    "who_are_you": {
+      "text": "I'm Barnaby, the Community Steward. I help manage local projects and keep the town thriving.",
+      "choices": [
+        {
+          "label": "Nice to meet you, but...",
+          "next_node": "what_are_you"
+        },
+        {
+          "label": "Back",
+          "next_node": "greeting"
+        }
+      ]
+    },
+    "what_are_you": {
+      "text": "Oh! I see your confusion! I- we I should say... The library had a bit of a mold problem and, well... that problem was me! I learned how to read from those dusty old books, and, well, the mayor let me-us stick around! ...So long as we agreed to stop eating the books.",
+      "choices": [
+        {
+          "label": "You're a mold colony?",
+          "next_node": "mold_colony"
+        }
+      ]
+    },
+    "mold_colony": {
+      "text": "You bet! Most cities would have exterminated me, but Mister Mayor insisted I was precious. Can you believe that? Me? Precious?",
+      "choices": [
+        {
+          "label": "You ARE precious, Barnaby.",
+          "next_node": "greeting"
+        }
+      ]
+    }
+  },
+  "offered_projects": [],
+  "custom_actions": []
+}

@@ -1,0 +1,220 @@
+{
+  "projects": [
+    {
+      "id": "proj_library",
+      "tier": 1,
+      "category": "civic_archive",
+      "location": "town_square_west",
+      "sponsor_npc_id": "librarian",
+      "title": "Town Library Renovation",
+      "tagline": "Restore the Library to its Former Glory",
+      "desc": "What's a library without books? This is... apparently. If you could pitch in... just a litte, then we could get the library back in shape!",
+      "goal": 500,
+      "donation_steps": [25, 100],
+      "requirements": {
+        "prereqs": [],
+        "min_level": 1,
+        "min_published": 0
+      },
+      "perk": {
+        "id": "perk_archival_lexicon",
+        "name": "Archival Lexicon Index",
+        "desc": "+15% Evaluation score bonus from matched contract boost keywords.",
+        "type": "keyword_bonus",
+        "value": 0.15,
+        "genres": []
+      },
+      "world_effects": {
+        "unlock_transitions": [],
+        "spawn_npcs": [],
+        "map_tile_changes": [
+          {
+            "map": "town_square",
+            "layer": "library_renovated",
+            "visible": true
+          }
+        ],
+        "completion_dialogue_flag": "library_renovated"
+      }
+    },
+    {
+      "id": "proj_cafe",
+      "tier": 1,
+      "category": "hospitality_hub",
+      "location": "town_square_east",
+      "sponsor_npc_id": "community_steward",
+      "title": "Writers' Coffee House",
+      "tagline": "Open a late-night espresso bar for focused drafting sessions.",
+      "desc": "Establish a cozy late-night hub stocked with strong espresso and quiet booths, helping you hit contract word-count targets with effortless flow.",
+      "goal": 750,
+      "donation_steps": [25, 100],
+      "requirements": {
+        "prereqs": [],
+        "min_level": 1,
+        "min_published": 0
+      },
+      "perk": {
+        "id": "perk_espresso_flow",
+        "name": "Espresso Flow State",
+        "desc": "+15% Word count evaluation multiplier when hitting contract target lengths.",
+        "type": "word_count_bonus",
+        "value": 0.15,
+        "genres": []
+      },
+      "world_effects": {
+        "unlock_transitions": [],
+        "spawn_npcs": [],
+        "map_tile_changes": [
+          {
+            "map": "town_square",
+            "layer": "cafe_open",
+            "visible": true
+          }
+        ],
+        "completion_dialogue_flag": "cafe_opened"
+      }
+    },
+    {
+      "id": "proj_newspaper",
+      "tier": 1,
+      "category": "local_media",
+      "location": "main_street_north",
+      "sponsor_npc_id": "community_steward",
+      "title": "Local Gazette Revival",
+      "tagline": "Restart the town printing press for weekly columns.",
+      "desc": "Rescue the town newspaper from bankruptcy so local authors earn recurring syndication royalties on every published piece.",
+      "goal": 1000,
+      "donation_steps": [50, 150],
+      "requirements": {
+        "prereqs": [],
+        "min_level": 1,
+        "min_published": 1
+      },
+      "perk": {
+        "id": "perk_syndicate_column",
+        "name": "Town Syndicate Column",
+        "desc": "+$25 Flat syndication royalty on every approved manuscript.",
+        "type": "flat_royalty_bonus",
+        "value": 25,
+        "genres": []
+      },
+      "world_effects": {
+        "unlock_transitions": [],
+        "spawn_npcs": [],
+        "map_tile_changes": [
+          {
+            "map": "town_square",
+            "layer": "gazette_newsstand",
+            "visible": true
+          }
+        ],
+        "completion_dialogue_flag": "gazette_revived"
+      }
+    },
+    {
+      "id": "proj_press",
+      "tier": 2,
+      "category": "publishing_guild",
+      "location": "printworks_district",
+      "sponsor_npc_id": "model_npc",
+      "title": "Indie Co-op Printing Press",
+      "tagline": "Form an independent publishing cooperative with national reach.",
+      "desc": "Equip local writers with commercial binding and distribution, attracting prestigious Tier 3 and Tier 4 publishers to the Job Board.",
+      "goal": 1800,
+      "donation_steps": [100, 250],
+      "requirements": {
+        "prereqs": ["proj_library", "proj_newspaper"],
+        "min_level": 2,
+        "min_published": 3
+      },
+      "perk": {
+        "id": "perk_guild_accreditation",
+        "name": "Publisher Guild Accreditation",
+        "desc": "Unlocks Hard (Tier 3) and Elite (Tier 4) publishers on the Job Board.",
+        "type": "unlock_publisher_tiers",
+        "value": 4,
+        "genres": []
+      },
+      "world_effects": {
+        "unlock_transitions": [],
+        "spawn_npcs": [],
+        "map_tile_changes": [
+          {
+            "map": "town_square",
+            "layer": "printworks_open",
+            "visible": true
+          }
+        ],
+        "completion_dialogue_flag": "printworks_established"
+      }
+    },
+    {
+      "id": "proj_workshop",
+      "tier": 2,
+      "category": "education_guild",
+      "location": "library_annex",
+      "sponsor_npc_id": "community_steward",
+      "title": "Editorial Critique Circle",
+      "tagline": "Host peer workshops to sharpen prose and structure.",
+      "desc": "Sponsor structured editorial workshops where town authors workshop drafts together, raising baseline manuscript evaluation scores.",
+      "goal": 2500,
+      "donation_steps": [100, 300],
+      "requirements": {
+        "prereqs": ["proj_library", "proj_cafe"],
+        "min_level": 2,
+        "min_published": 4
+      },
+      "perk": {
+        "id": "perk_editorial_critique",
+        "name": "Editorial Peer Review",
+        "desc": "+0.15x Evaluation score multiplier on all submitted manuscripts.",
+        "type": "score_multiplier_bonus",
+        "value": 0.15,
+        "genres": []
+      },
+      "world_effects": {
+        "unlock_transitions": [],
+        "spawn_npcs": [],
+        "map_tile_changes": [],
+        "completion_dialogue_flag": "workshop_active"
+      }
+    },
+    {
+      "id": "proj_sanctuary",
+      "tier": 3,
+      "category": "landmark_retreat",
+      "location": "overlook_trail",
+      "sponsor_npc_id": "community_steward",
+      "title": "Mountain Writers' Sanctuary",
+      "tagline": "Build a secluded highland retreat for acclaimed authors.",
+      "desc": "Construct a timber-and-stone retreat overlooking the valley, establishing the town as a literary destination and boosting all contract payouts.",
+      "goal": 5000,
+      "donation_steps": [250, 500],
+      "requirements": {
+        "prereqs": ["proj_press", "proj_workshop"],
+        "min_level": 3,
+        "min_published": 8
+      },
+      "perk": {
+        "id": "perk_patron_endowment",
+        "name": "Patron of Letters Endowment",
+        "desc": "+25% Global payout multiplier across all genres and publishers.",
+        "type": "global_pay_multiplier",
+        "value": 0.25,
+        "genres": []
+      },
+      "world_effects": {
+        "unlock_transitions": ["overlook_trail_gate"],
+        "spawn_npcs": [],
+        "map_tile_changes": [
+          {
+            "map": "town_square",
+            "layer": "sanctuary_trail_open",
+            "visible": true
+          }
+        ],
+        "completion_dialogue_flag": "sanctuary_built"
+      }
+    }
+  ]
+}

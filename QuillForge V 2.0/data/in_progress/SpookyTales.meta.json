@@ -1,0 +1,27 @@
+{
+  "id": 55,
+  "publisher": "Spooky Tales",
+  "genre": "Science Fiction",
+  "title": "The Missing Keycard",
+  "words": 300,
+  "pay": 50,
+  "topic": "A rebel broadcast hijacking the mandatory daily state propaganda feed",
+  "rules": {
+    "min_words": 500,
+    "max_words": 1500,
+    "min_relevance_score": 1,
+    "boost_keywords": [
+      "broadcast",
+      "feed",
+      "rebel",
+      "screen",
+      "truth"
+    ],
+    "penalty_keywords": [
+      "vampire",
+      "werewolf",
+      "ghost"
+    ]
+  },
+  "keywords": []
+}

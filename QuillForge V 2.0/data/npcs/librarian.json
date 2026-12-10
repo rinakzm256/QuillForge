@@ -1,0 +1,266 @@
+{
+  "npc_id": "librarian",
+  "name": "Ethel",
+  "title": "Librarian",
+  "speed": 60.0,
+  "sprite_path": "assets/sprites/npcs/librarian",
+  "splash_art_path": "assets/ui/splash/librarian.png",
+  "interactable": true,
+  "interaction_radius": 28.0,
+  "placements": [
+    {
+      "map": "bedroom_player",
+      "x": 300,
+      "y": 110,
+      "direction": "front",
+      "behavior": {
+        "type": "idle",
+        "face_player_on_interact": true
+      }
+    }
+  ],
+    "dialogue_root": "greeting",
+    "dialogue_nodes": {
+        "greeting": {
+            "text": "W-welcome... What brings you here?",
+            "choices": [
+                {
+                    "label": "I'm looking to check out a book.",
+                    "next_node": "book_request"
+                },
+                {
+                    "label": "How are you?",
+                    "next_node": "small_talk"
+                },
+                {
+                    "label": "Do you get many visitors?",
+                    "next_node": "visitor_question"
+                },
+                {
+                    "label": "I have a question about the library.",
+                    "next_node": "library_question"
+                }
+            ]
+        },
+        "book_request": {
+            "text": "A b-book? Are you sure? I-I mean, we HAVE books, but... well, you know. It's been a while since anyone's checked one out.",
+            "choices": [
+                {
+                    "label": "Yes, I'm sure. I'd like to check one out.",
+                    "next_node": "books_checkout"
+                },
+                {
+                    "label": "You're right. I'm actually just here for the computers...",
+                    "next_node": "computers"
+                },
+                {
+                    "label": "Actually, I've changed my mind.",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "small_talk":{
+            "text": "Umm... I'm doing okay! I-I didn't expect anyone to come by today, so it's nice to have some company.",
+            "choices": [
+                {
+                    "label": "I can keep you company if you'd like.",
+                    "next_node": "company"
+                },
+                {
+                    "label": "Tell me about yourself.",
+                    "next_node": "who_are_you"
+                },
+                {
+                    "label": "I should get going.",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "visitor_question": {
+            "text": "V-visitors? Well, not many, to be honest. Most people just come in to use the computers, but... even that's been slow lately. Kids don't leave their rooms much, anymore.",
+            "choices": [
+                {
+                    "label": "Why is that?",
+                    "next_node": "kids_these_days"
+                },
+                {
+                    "label": "You can count on me to be a regular!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "library_question": {
+            "text": "A question about the library? Well, I-I guess I can answer a few things. What would you like to know?",
+            "choices": [
+                {
+                    "label": "What kind of books do you have?",
+                    "next_node": "book_types"
+                },
+                {
+                    "label": "How long has this library been here?",
+                    "next_node": "library_history"
+                },
+                {
+                    "label": "I should get going.",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "books_checkout": {
+            "text": "W-well, to be honest, we don't really have... any... at the moment. They've all either been stolen, or become slime food. Mayor told him to stop... but...",
+            "choices": [
+                {
+                    "label": "Barnaby?",
+                    "next_node": "Barnaby"
+                },
+                {
+                    "label": "Oh no! Is there any way I can help?",
+                    "next_node": "Help"
+                },
+                {
+                    "label": "O-oh... thanks, anyways.",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "computers": {
+            "text": "I... could've guessed as much.",
+            "choices": [
+                {
+                    "label": "Just joking!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "company": {
+            "text": "You want to keep me company? I...",
+            "choices":[
+                {
+                    "label": "Of course! You seem like good company.",
+                    "next_node": "flattered"
+                },
+                {
+                    "label": "What types of books are you into?",
+                    "next_node": "books"
+                },
+                {
+                    "label": "Gotta go, I'll catch you later!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "who_are_you": {
+            "text": "I'm Ethel, the town librarian. If you're looking for my predecessor, Mr Fawkes, he's retired. Things are... difficult without him.",
+            "choices":[
+                {
+                    "label": "How long have you been here?",
+                    "next_node": "personal_history"
+                },
+                {
+                    "label": "What's it like working here?",
+                    "next_node": "what_its_like"
+                },
+                {
+                    "label": "It's very nice to meet you!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "kids_these_days": {
+            "text": "Well, some of the older folks here like to blame technology... but I think it's more complicated. The library just isn't the space it used to be for the youth! That, and those terrible greedy businesses that want to drive them onto the internet twenty-four-seven. It's horrible- it's absolutely horrid and if I had half a mind to do something about it then I would just-!! S-sorry, I got a little carried away.",
+            "choices":[
+                {
+                    "label": "I understand.",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "book_types": {
+            "text": "Good question! We have... books... somewhere?",
+            "choices":[
+                {
+                    "label": "Somewhere?",
+                    "next_node": "books_checkout"
+                }
+            ]
+        },
+        "library_history": {
+            "text": "Mr Fawkes built this place fifty years ago! It... used to be a lot more than this...",
+            "choices":[
+                {
+                    "label": "What happened?",
+                    "next_node": "what_happened"
+                },
+                {
+                    "label": "Good to know.",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "Barnaby": {
+            "text": "I-I'm not pointing fingers... but yes, Barnaby. N-not that it's their fault!",
+            "choices":[
+                {
+                    "label": "They promised they'd stop!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "Help": {
+            "text": "You want to help??? Well, I suppose I may have a few things...",
+            "choices":[
+                {
+                    "label": "Just let me know what I can do!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "flattered": {
+            "text": "R-really? I've never been told that before...",
+            "choices":[
+                {
+                    "label": "You bet it's true!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "books": {
+            "text": "Well, I really love Fantasy- oh and Sci-Fi! Romance is popular nowadays, but It just never really resonated- oh! I can't forget about thrillers! I love a good...",
+            "choices":[
+                {
+                    "label": "Woah, you seem passionate!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "personal_history": {
+            "text": "I've been here for a few years now. Mr. Fawkes taught me everything I know, and now... I don't really know how to manage without him.",
+            "choices":[
+                {
+                    "label": "I'm here, if you need help!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "what_its_like": {
+            "text": "It's very quiet, to be honest. It used to be more lively back when Fawkes ran the place.",
+            "choices":[
+                {
+                    "label": "You seem to manage!",
+                    "next_node": "greeting"
+                }
+            ]
+        },
+        "what_happened": {
+            "text": "Well, after Mr Fawkes retired, we got hit with funding cut after funding cut. I just didn't know what to do! Before I realized, it was just me left, and I've been keeping the dream alive... the best I can.",
+            "choices":[
+                {
+                    "label": "Is there any way I can help?",
+                    "next_node": "Help"
+                }
+            ]
+        }
+    },
+    "offered_projects": [],
+    "custom_actions": []
+}

@@ -1,0 +1,49 @@
+{
+  "tips": [
+    {
+      "category": "CRAFT",
+      "title": "Vary Your Sentence Rhythm",
+      "body": "Mix crisp, punchy sentences with longer descriptive clauses. SimulatedJudge rewards strong pacing variance over monotonous sentence lengths."
+    },
+    {
+      "category": "EVALUATION",
+      "title": "Aim for Natural Readability",
+      "body": "Manuscripts with an Automated Readability Index (ARI) between 6 and 14 earn a 1.15x critique multiplier. Avoid repetitive words or wall-of-text run-ons."
+    },
+    {
+      "category": "GENRE",
+      "title": "Lean Into Genre Vocabulary",
+      "body": "Every publisher looks for thematic atmosphere. Weaving genre-specific imagery and contract boost keywords into your prose raises your final grade."
+    },
+    {
+      "category": "WORD COUNT",
+      "title": "Hit the Sweet Spot Window",
+      "body": "Delivering between 90% and 125% of a contract's target word count grants a 1.2x length bonus. Submitting under 50% results in immediate rejection."
+    },
+    {
+      "category": "STREAKS",
+      "title": "Build a 7-Day Publishing Streak",
+      "body": "Publishing at least one contract per calendar day increases your payout multiplier by +10% per consecutive day, up to 1.6x on Day 7."
+    },
+    {
+      "category": "ARCHIVE",
+      "title": "Tag & Organize Your Drafts",
+      "body": "Use comma-separated tags in Save As or the File Browser to organize manuscripts by genre, series, or revision stage via .meta.json sidecars."
+    },
+    {
+      "category": "COMMUNITY",
+      "title": "Invest in Town Landmarks",
+      "body": "Spend your royalties on restoring the Town Library and civic projects to unlock permanent genre pay boosts, keyword bonuses, and passive royalties."
+    },
+    {
+      "category": "CRAFT",
+      "title": "Show Emotion Through Action",
+      "body": "Instead of naming an emotion directly, ground the reader in physical detail—a trembling coffee cup, a paused pen, or rain against the windowpane."
+    },
+    {
+      "category": "FREEWRITE",
+      "title": "Warm Up in Freewrite Mode",
+      "body": "Need to test ideas without deadline pressure? Freewrite opens the CRT word processor directly so you can draft, tag, and export .txt files freely."
+    }
+  ]
+}

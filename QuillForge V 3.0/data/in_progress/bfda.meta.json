@@ -1,0 +1,56 @@
+{
+  "id": "job_library_writer",
+  "special_job_id": "job_library_writer",
+  "is_special_job": true,
+  "npc_id": "librarian",
+  "npc_name": "Ethel",
+  "title": "Repopulate the Library!",
+  "topic": "Repopulate the Library!",
+  "publisher": "Ethel",
+  "genre": "Fantasy",
+  "prompt": "The fantasy section is sparse thanks to a... *cough cough*... special someone. Write a short story to help inspire the young ones!",
+  "pay": 1100,
+  "base_pay": 1100,
+  "exp_reward": 220,
+  "words": 400,
+  "min_words": 400,
+  "boost_keywords": [
+    "magic",
+    "adventure",
+    "dragon",
+    "wizard",
+    "hero",
+    "quest",
+    "castle",
+    "sword",
+    "kingdom",
+    "mystery"
+  ],
+  "keywords": [
+    "magic",
+    "adventure",
+    "dragon",
+    "wizard",
+    "hero",
+    "quest",
+    "castle",
+    "sword",
+    "kingdom",
+    "mystery"
+  ],
+  "rules": {
+    "words": 400,
+    "boost_keywords": [
+      "magic",
+      "adventure",
+      "dragon",
+      "wizard",
+      "hero",
+      "quest",
+      "castle",
+      "sword",
+      "kingdom",
+      "mystery"
+    ]
+  }
+}

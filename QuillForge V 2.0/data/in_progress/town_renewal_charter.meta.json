@@ -1,0 +1,41 @@
+{
+  "id": "job_town_charter",
+  "special_job_id": "job_town_charter",
+  "is_special_job": true,
+  "npc_id": "model_npc",
+  "npc_name": "Barnaby",
+  "title": "The Town Renewal Charter",
+  "topic": "The Town Renewal Charter",
+  "publisher": "Barnaby (Town Council)",
+  "genre": "News",
+  "prompt": "Draft an inspiring public proclamation outlining the town's restoration plans and rallying residents to support local revitalization.",
+  "pay": 650,
+  "base_pay": 650,
+  "exp_reward": 120,
+  "words": 250,
+  "min_words": 250,
+  "boost_keywords": [
+    "town",
+    "community",
+    "restore",
+    "future",
+    "together"
+  ],
+  "keywords": [
+    "town",
+    "community",
+    "restore",
+    "future",
+    "together"
+  ],
+  "rules": {
+    "words": 250,
+    "boost_keywords": [
+      "town",
+      "community",
+      "restore",
+      "future",
+      "together"
+    ]
+  }
+}

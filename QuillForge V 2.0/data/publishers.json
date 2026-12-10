@@ -1,0 +1,451 @@
+[
+  {
+    "id": "pub_rom_01",
+    "name": "Hearthside Heartbreaks",
+    "tier": "Easy",
+    "specialties": ["Romance"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Sweet, cozy romance! Fast turnaround and very low pressure."
+  },
+  {
+    "id": "pub_rom_02",
+    "name": "Blush & Blossom Press",
+    "tier": "Medium",
+    "specialties": ["Romance"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Charming contemporary and historical love stories with solid chemistry."
+  },
+  {
+    "id": "pub_rom_03",
+    "name": "Passionate Pulse Monthly",
+    "tier": "Hard",
+    "specialties": ["Romance"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "High emotional stakes, intense romantic tension, and sharp prose required."
+  },
+  {
+    "id": "pub_rom_04",
+    "name": "Everlasting Rose Guild",
+    "tier": "Elite",
+    "specialties": ["Romance"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Masterpiece-level romance. We accept only unforgettable, breathtaking narrative arcs."
+  },
+
+  {
+    "id": "pub_mys_01",
+    "name": "Tea & Whodunit Press",
+    "tier": "Easy",
+    "specialties": ["Mystery/Thriller"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Lighthearted cozy mysteries! We just love a fun, clever puzzle."
+  },
+  {
+    "id": "pub_mys_02",
+    "name": "Chronicle Crime Gazette",
+    "tier": "Medium",
+    "specialties": ["Mystery/Thriller"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Solid procedural work and engaging suspense are mandatory."
+  },
+  {
+    "id": "pub_mys_03",
+    "name": "Shadow & Cipher Review",
+    "tier": "Hard",
+    "specialties": ["Mystery/Thriller"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "Intricate espionage and psychological thrillers with airtight logic."
+  },
+  {
+    "id": "pub_mys_04",
+    "name": "The Obsidian Syndicate",
+    "tier": "Elite",
+    "specialties": ["Mystery/Thriller"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Flawless criminal conspiracies and psychological depth required."
+  },
+
+  {
+    "id": "pub_sci_01",
+    "name": "Pulp Planet Digest",
+    "tier": "Easy",
+    "specialties": ["Science Fiction"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Fun space adventures and retro sci-fi tropes! Fast approval."
+  },
+  {
+    "id": "pub_sci_02",
+    "name": "Neon Pulse Media",
+    "tier": "Medium",
+    "specialties": ["Science Fiction"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Fast-paced cyberpunk and speculative tech. Keep readers hooked."
+  },
+  {
+    "id": "pub_sci_03",
+    "name": "Voidwalker Science Journal",
+    "tier": "Hard",
+    "specialties": ["Science Fiction"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "Rigorous hard sci-fi and believable futuristic concepts required."
+  },
+  {
+    "id": "pub_sci_04",
+    "name": "Starlight Orbital Syndicate",
+    "tier": "Elite",
+    "specialties": ["Science Fiction"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Grand space opera and profound speculative themes only."
+  },
+
+  {
+    "id": "pub_fan_01",
+    "name": "Pixie Pouch Pamphlets",
+    "tier": "Easy",
+    "specialties": ["Fantasy"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Whimsical fairy tales and light magic! Easy payout."
+  },
+  {
+    "id": "pub_fan_02",
+    "name": "Wyvern's Hearth Press",
+    "tier": "Medium",
+    "specialties": ["Fantasy"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Solid urban and high fantasy with clear magic systems."
+  },
+  {
+    "id": "pub_fan_03",
+    "name": "Iron & Ash Chronicle",
+    "tier": "Hard",
+    "specialties": ["Fantasy"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "Gritty dark fantasy with high stakes and deep lore."
+  },
+  {
+    "id": "pub_fan_04",
+    "name": "Aetherium High Fantasy Guild",
+    "tier": "Elite",
+    "specialties": ["Fantasy"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Only majestic worldbuilding worthy of the arch-mage archives."
+  },
+
+  {
+    "id": "pub_hor_01",
+    "name": "Creepy Campfire Tales",
+    "tier": "Easy",
+    "specialties": ["Horror"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Fun slasher scares and spooky urban legends! Quick reads."
+  },
+  {
+    "id": "pub_hor_02",
+    "name": "Gargoyle Haunt Monthly",
+    "tier": "Medium",
+    "specialties": ["Horror"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Effective supernatural haunts and classic creature features."
+  },
+  {
+    "id": "pub_hor_03",
+    "name": "Cryptic Shadows House",
+    "tier": "Hard",
+    "specialties": ["Horror"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "Disturbing psychological horror and intense atmospheric tension."
+  },
+  {
+    "id": "pub_hor_04",
+    "name": "The Eldritch Abyss Press",
+    "tier": "Elite",
+    "specialties": ["Horror"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Mind-bending cosmic horror and haunting literary dread."
+  },
+
+  {
+    "id": "pub_his_01",
+    "name": "Yesterday's Echoes",
+    "tier": "Easy",
+    "specialties": ["Historical Fiction"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Broad historical flavor with gentle accuracy checks."
+  },
+  {
+    "id": "pub_his_02",
+    "name": "Century Gazette",
+    "tier": "Medium",
+    "specialties": ["Historical Fiction"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Well-researched Victorian, Medieval, and WWII narratives."
+  },
+  {
+    "id": "pub_his_03",
+    "name": "Ironclad Historical Review",
+    "tier": "Hard",
+    "specialties": ["Historical Fiction"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "Rigorous period detail and strict cultural authenticity required."
+  },
+  {
+    "id": "pub_his_04",
+    "name": "The Imperial Archive",
+    "tier": "Elite",
+    "specialties": ["Historical Fiction"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Epic historical tapestries executing flawless period prose."
+  },
+
+  {
+    "id": "pub_act_01",
+    "name": "Pulp Action Weekly",
+    "tier": "Easy",
+    "specialties": ["Action/Adventure"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "High octane action, explosions, and fun chases!"
+  },
+  {
+    "id": "pub_act_02",
+    "name": "Paperback Odyssey",
+    "tier": "Medium",
+    "specialties": ["Action/Adventure"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Exciting treasure hunts, mercenary missions, and survival runs."
+  },
+  {
+    "id": "pub_act_03",
+    "name": "Vanguard Mercenary Press",
+    "tier": "Hard",
+    "specialties": ["Action/Adventure"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "Tense tactical operations, nautical battles, and desperate survival."
+  },
+  {
+    "id": "pub_act_04",
+    "name": "The Apex Expedition",
+    "tier": "Elite",
+    "specialties": ["Action/Adventure"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Flawless cinematic pacing and unforgettable globe-trotting setpieces."
+  },
+
+  {
+    "id": "pub_ya_01",
+    "name": "Locker Room Zine",
+    "tier": "Easy",
+    "specialties": ["Young Adult"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Relatable high school romance and casual coming-of-age stories."
+  },
+  {
+    "id": "pub_ya_02",
+    "name": "Papercut Teen Monthly",
+    "tier": "Medium",
+    "specialties": ["Young Adult"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Strong teenage perspectives across YA Sci-Fi, Fantasy, and Drama."
+  },
+  {
+    "id": "pub_ya_03",
+    "name": "Rebel Heart Press",
+    "tier": "Hard",
+    "specialties": ["Young Adult"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "High-stakes dystopian rebellion and emotional coming-of-age arcs."
+  },
+  {
+    "id": "pub_ya_04",
+    "name": "Crown & Chosen Quarterly",
+    "tier": "Elite",
+    "specialties": ["Young Adult"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Bestseller-level YA fantasy sagas and deep emotional storytelling."
+  },
+
+  {
+    "id": "pub_com_01",
+    "name": "Giggling Golem Gazette",
+    "tier": "Easy",
+    "specialties": ["Comedy/Humor"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Slapstick giggles, silly jokes, and funny blunders accepted!"
+  },
+  {
+    "id": "pub_com_02",
+    "name": "Snicker & Wit Press",
+    "tier": "Medium",
+    "specialties": ["Comedy/Humor"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Charming romantic comedies and sharp workplace satires."
+  },
+  {
+    "id": "pub_com_03",
+    "name": "The Dark Satirist",
+    "tier": "Hard",
+    "specialties": ["Comedy/Humor"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "Biting dark comedy, absurd existential humor, and clever ironies."
+  },
+  {
+    "id": "pub_com_04",
+    "name": "Jester's Court Society",
+    "tier": "Elite",
+    "specialties": ["Comedy/Humor"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Brilliant, masterclass comedic writing and razor-sharp wit."
+  },
+
+  {
+    "id": "pub_lit_01",
+    "name": "The Quiet Page",
+    "tier": "Easy",
+    "specialties": ["Literary Fiction"],
+    "pay_multiplier": 1.0,
+    "strictness": 0.8,
+    "min_words": 20,
+    "max_words": 200,
+    "custom_note": "Thoughtful, cozy character vignettes. Low strictness."
+  },
+  {
+    "id": "pub_lit_02",
+    "name": "Solitude & Ink Review",
+    "tier": "Medium",
+    "specialties": ["Literary Fiction"],
+    "pay_multiplier": 1.5,
+    "strictness": 1.0,
+    "min_words": 40,
+    "max_words": 400,
+    "custom_note": "Expressive contemporary drama and family sagas."
+  },
+  {
+    "id": "pub_lit_03",
+    "name": "Prism & Petal Magick",
+    "tier": "Hard",
+    "specialties": ["Literary Fiction"],
+    "pay_multiplier": 2.2,
+    "strictness": 1.25,
+    "min_words": 65,
+    "max_words": 650,
+    "custom_note": "Complex magical realism and haunting historical literary pieces."
+  },
+  {
+    "id": "pub_lit_04",
+    "name": "The Pantheon Quarterly",
+    "tier": "Elite",
+    "specialties": ["Literary Fiction"],
+    "pay_multiplier": 3.0,
+    "strictness": 1.45,
+    "min_words": 90,
+    "max_words": 1000,
+    "custom_note": "Maximum payout for profound thematic execution and immaculate style."
+  }
+]
